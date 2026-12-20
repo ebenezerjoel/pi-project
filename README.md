@@ -28,4 +28,4 @@ A trading strategy can appear successful on historical data but fail on new data
 
 ## Tools
 
-Python, mpmath, yfinance, Matplotlib. Built while learning Python
+Python, mpmath, yfinance, Matplotlib. Developed as a personal project to explore numerical patterns, probability and financial market predictability.
